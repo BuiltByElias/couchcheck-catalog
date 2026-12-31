@@ -1,6 +1,6 @@
 # CouchCheck public TVmaze catalog
 
-Copy only this directory into the proposed public `sneakertweakers/couchcheck-catalog` repository. It contains the catalog generator, fixture tests and static-only deployment configuration, plus no private CouchCheck app code. TVmaze data and adapted public snapshots are attributed to [TVmaze](https://www.tvmaze.com/api) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The generator converts source fields into compact browse and search records and verifies regular first episodes. Posters remain linked to TVmaze. Trakt ranks stay in the CouchCheck client.
+Copy only this directory into the proposed public `BuiltByElias/couchcheck-catalog` repository. It contains the catalog generator, fixture tests and static-only deployment configuration, plus no private CouchCheck app code. TVmaze data and adapted public snapshots are attributed to [TVmaze](https://www.tvmaze.com/api) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The generator converts source fields into compact browse and search records and verifies regular first episodes. Posters remain linked to TVmaze. Trakt ranks stay in the CouchCheck client.
 
 ## Local
 
